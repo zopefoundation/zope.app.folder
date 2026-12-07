@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.app.folder"
-version = "6.1"
+version = "6.2.dev0"
 description = "Folder Content Type for Zope 3"
 license = "ZPL-2.1"
 classifiers = [
